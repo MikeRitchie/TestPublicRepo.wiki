@@ -15,7 +15,7 @@ Queries are used to retrieve entity data from Kahua. They are defined within a H
 * Type:
 
 In addition, queries can include the following optional data:
-* Conditions:
+* [[Conditions|Conditions]]:
 * Explicits:
 * Parameters:
 * Processors:
